@@ -1,1 +1,209 @@
 /* your code here */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #12db82;
+}
+
+/* Main product section */
+.product {
+    width: 700px;
+    min-height: 500px;
+    margin: 80px auto;
+    background-color: white;
+    display: flex;
+    padding: 25px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* LEFT SIDE - PRODUCT PHOTO */
+.product__photo {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.photo-container {
+    width: 100%;
+    height: 330px;
+    background-color: #9be51c;
+    position: relative;
+}
+
+.photo-main {
+    width: 100%;
+    height: 280px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.photo-main img {
+    width: 90%;
+    height: 90%;
+    object-fit: contain;
+}
+
+/* Share + heart icons */
+.controls {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    right: 10px;
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    z-index: 2;
+}
+
+.controls i {
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.controls i:hover {
+    transform: scale(1.2);
+}
+
+/* Small images below main image */
+.photo-album {
+    background-color: white;
+    width: 90%;
+    margin-top: -5px;
+    padding: 10px;
+}
+
+.photo-album ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.photo-album li {
+    width: 50px;
+    height: 50px;
+    border: 1px solid #ddd;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.photo-album li:hover {
+    border: 2px solid #9be51c;
+}
+
+.photo-album img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+
+/* RIGHT SIDE - PRODUCT INFORMATION */
+.product__info {
+    width: 50%;
+    padding: 15px 20px;
+}
+
+.title h1 {
+    font-size: 20px;
+    margin: 0 0 5px;
+    color: #444;
+}
+
+.title span {
+    font-size: 9px;
+    color: #aaa;
+}
+
+/* PRICE */
+.price {
+    margin: 25px 0;
+    font-size: 13px;
+    color: #f44336;
+}
+
+.price span {
+    font-size: 28px;
+    color: #f44336;
+}
+
+
+/* SELECT COLOR */
+.variant h3 {
+    font-size: 9px;
+    color: #aaa;
+    margin-bottom: 10px;
+}
+
+.variant ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 8px;
+}
+
+.variant li {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 1px solid #ddd;
+    cursor: pointer;
+}
+
+.variant li:hover {
+    border: 2px solid #333;
+    transform: scale(1.1);
+}
+
+.variant img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* BENEFITS / DESCRIPTION */
+.description {
+    margin-top: 25px;
+}
+
+.description::before {
+    content: "BENEFITS";
+    display: block;
+    font-size: 9px;
+    color: #aaa;
+    margin-bottom: 10px;
+}
+
+/* ADD TO CART */
+.description::after {
+    content: "ADD TO CART";
+    display: block;
+    width: 110px;
+    padding: 12px;
+    margin-top: 25px;
+    background-color: #ff4b4b;
+    color: white;
+    text-align: center;
+    font-size: 10px;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.description::after:hover {
+    background-color: #e53935;
+}
